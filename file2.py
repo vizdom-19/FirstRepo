@@ -10,5 +10,8 @@ print("Ab dikhata hu tujeh me kon h bharosike")
 print("Aaj mera mood kharab hai mujhse mat bhid to lomdike")
 print("Ab bhut ho gaya tera bhay nikal idhr se")
 
+print("Ab jo tera haal hoga")
+print("Uska Jimmedar tu khud hoga samjah na halelua")
+
 
 
