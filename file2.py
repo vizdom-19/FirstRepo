@@ -6,5 +6,9 @@ print("Ajj ki party meri taraf se")
 print("Bas Yar bahut hua jeewan mera")
 print("2024isgone")
 print("Ab dikhata hu tujeh me kon h bharosike")
+
 print("Aaj mera mood kharab hai mujhse mat bhid to lomdike")
 print("Ab bhut ho gaya tera bhay nikal idhr se")
+
+
+
