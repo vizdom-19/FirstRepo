@@ -13,6 +13,7 @@ print("Ab bhut ho gaya tera bhay nikal idhr se")
 print("Ab jo tera haal hoga")
 print("Uska Jimmedar tu khud hoga samjah na halelua")
 print("JiHa")
+print("ab mujhe neend arahi h")
 
 
 
